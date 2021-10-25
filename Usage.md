@@ -14,7 +14,7 @@ Either use the menu item or press the shortcut (Ctrl+O) to open up the file dial
 
 You will be able to load your replays in a few seconds if you understand how Rewind works:
 
-
+![Animation opening replay with file watcher](https://i.imgur.com/Pz15zbB.gif)
 
 
 Rewind will watch for any new replay file that gets inserted into the `osu!/Replays` folder. It will then take a look at your osu! game files to know which beatmap to load (even unsubmitted maps / practice maps can be loaded).
