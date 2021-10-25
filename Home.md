@@ -1,1 +1,2 @@
-Welcome to the rewind wiki!
+Table of contents:
+1. [Setting up Rewind](wiki/Setup)
