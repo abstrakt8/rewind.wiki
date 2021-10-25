@@ -1,2 +1,3 @@
-Table of contents:
+If you are new read the following pages:
 1. [Setting up Rewind](wiki/Setup)
+2. [How to use Rewind](wiki/Usage)
