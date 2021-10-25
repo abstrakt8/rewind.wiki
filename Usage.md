@@ -1,4 +1,4 @@
-Currently there are two ways to open a replay in Rewind:
+Currently there are a few ways to open a replay in Rewind:
 
 1. Selecting a replay file (`.osr`) from your file system
 2. Using a folder watcher that watches `osu!/Replays` folder
