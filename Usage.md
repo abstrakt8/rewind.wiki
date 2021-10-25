@@ -10,7 +10,7 @@ Either use the menu item or press the shortcut (Ctrl+O) to open up the file dial
 
 ![Animation opening replay manually](https://i.imgur.com/bUhe94p.gif)
 
-## `osu!/Replays` folder watcher 
+## File watcher
 
 You will be able to load your replays in a few seconds if you understand how the file watcher works:
 
