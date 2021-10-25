@@ -4,13 +4,13 @@ Currently there are a few ways to open a replay in Rewind:
 2. Using a folder watcher that watches `osu!/Replays` folder
 3. *(soon)* Using a built-in song/replay browser 
 
-## Selecting a replay file (`.osr`) from your file system
+## Manual selection
 
 Either use the menu item or press the shortcut (Ctrl+O) to open up the file dialog to select your replay file (ending with `.osr`).
 
 ![Animation opening replay manually](https://i.imgur.com/bUhe94p.gif)
 
-## Using the `osu!/Replays` folder watcher 
+## `osu!/Replays` folder watcher 
 
 You will be able to load your replays in a few seconds if you understand how Rewind works:
 
