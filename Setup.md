@@ -9,10 +9,14 @@ In order for Rewind to work, the following directories / files will be checked a
 
 If one of them does not exist, an error message will be shown. 
 
-**[Note]** If you have just recently installed osu!, the “Replays” folder might not exist. In that case, add an empty folder with that name.
+**Notes**
 
-**[Note2]** Only works for osu!stable, no support for osu!lazer yet (?).
+* If your beatmap folder is not named `Songs` then create a symbolic link named `Songs` to your beatmaps folder (let's say `Beatmaps`). Run a console as an admin and execute: 
 
-**[Note3]** The osu! folder check will be done every time Rewind is started. This means that you might be asked to enter the osu! folder location again, if you have moved it to somewhere else.
+```
+mklink /D Songs Beatmaps
+```
 
-**[Upcoming]** Using some magic to detect your osu! folder automatically and giving it to you as a suggestion.
+* If you have just recently installed osu!, the “Replays” folder might not exist. In that case, add an empty folder with that name.
+
+* The osu! folder check will be done every time Rewind is started. This means that you might be asked to enter the osu! folder location again, if you have moved it to somewhere else.
