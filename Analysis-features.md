@@ -12,7 +12,7 @@ Certain frames are interesting and are therefore highlighted (enlarged + color):
 
 Technically speaking we don’t know the true positions of the cursor between two recorded frames, that’s why Rewind tries to predict them via interpolation to give a smooth feeling.
 
-## Slider dev mode
+## Slider Dev Mode
 
 Gives you a better idea of why you missed a slider end or a slider tick:
 
