@@ -12,11 +12,8 @@ If one of them does not exist, an error message will be shown.
 **Notes**
 
 * If your beatmap folder is not named `Songs` then create a symbolic link named `Songs` to your beatmaps folder (let's say `Beatmaps`). Run a console as an admin and execute: 
-
 ```
 mklink /D Songs Beatmaps
 ```
-
 * If you have just recently installed osu!, the “Replays” folder might not exist. In that case, add an empty folder with that name.
-
 * The osu! folder check will be done every time Rewind is started. This means that you might be asked to enter the osu! folder location again, if you have moved it to somewhere else.
