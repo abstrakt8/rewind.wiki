@@ -1,4 +1,3 @@
-# Initial Setup
 The first time Rewind is launched you will be greeted with a setup screen in which you are asked to enter your osu! location. If you don’t know where it is then follow these steps:
 * Open osu!
 * Open the settings (Ctrl+O)
