@@ -12,7 +12,7 @@ As of now edit the path of the "rewind.cfg" file or just delete it.
 
 ## The audio is really out of sync after seeking
 
-Yes, this often happens with `.mp3` files with variable bit rate length. As of now use something like Audacity to convert the `.mp3` to have a constant bit rate.
+Yes, this often happens with `.mp3` files with variable bit rate. As of now use something like Audacity to convert the `.mp3` to have a constant bit rate.
 
 ## I have another question!
 Please join the [osu! University Discord](https://discord.com/invite/QubdHdnBVg) and ask us there! Provide us as much information as possible, e.g., operating system, app version, log files, screenshots...
