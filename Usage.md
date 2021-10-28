@@ -12,17 +12,19 @@ Either use the menu item or press the shortcut (Ctrl+O) to open up the file dial
 
 ## File watcher
 
-You will be able to load your replays in a few seconds if you understand how the file watcher works:
+This will be the most convenient way to use Rewind since you usually want to have a look at your replay straight after up 
 
 Rewind will watch for any new replay file that gets inserted into the `osu!/Replays` folder. It will then take a look at your osu! game files to know which beatmap to load (even unsubmitted maps / practice maps can be loaded).
 
 So following ways are possible:
+* At a score screen, press F2 to export the replay to the `Replays` folder ([clip](https://youtu.be/8jDJOWPbK-I))
+* At a fail screen you can also press F2 to export the failed replay ([clip](https://youtu.be/b_kk0u2ks9U))
 * Add a replay file into the “Replays” folder (with copy paste for example)
-* At a score screen, press F2 to export the replay to the `Replays` folder.
-* At a fail screen you can also press F2 to export the failed replay.
 
-**[Note]** If you actually fail a run and want to see that replay, don't smash the ESC key out of habit / frustration, otherwise the replay is lost forever. Exporting a failed replay is only possible at the fail screen. 
+**Notes**:
 
-**[Note2]** You can even export a replay after passing a map in multiplayer. If you fail during a multiplayer game, then there is no way to get the replay.
+* If you actually fail a run and want to see that replay, don't smash the ESC key out of habit / frustration, otherwise the replay is lost forever. Exporting a failed replay is only possible at the fail screen. 
+* You can even export a replay after passing a map in multiplayer. If you fail during a multiplayer game, then there is no way to get the replay.
+* One downside of this method is that the `osu!/Replays` folder will actually be filled with the exported replays so make sure to occasionally clean up the replays folder.
 
 
