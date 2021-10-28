@@ -25,6 +25,6 @@ Therefore you can use the file watcher in the following ways:
 
 * If you actually fail a run and want to see that replay, don't smash the ESC key out of habit / frustration, otherwise the replay is lost forever. Exporting a failed replay is only possible at the fail screen. 
 * You can even export a replay after passing a map in multiplayer. If you fail during a multiplayer game, then there is no way to get the replay.
-* One downside of this method is that the `osu!/Replays` folder will actually be filled with the exported replays so make sure to occasionally clean up the replays folder.
+* One downside of this method is that the `osu!/Replays` folder will actually be filled with the exported replays so make sure to occasionally clean it up.
 
 
