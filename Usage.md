@@ -12,11 +12,11 @@ Either use the menu item or press the shortcut (Ctrl+O) to open up the file dial
 
 ## File watcher
 
-This will be the most convenient way to use Rewind since you usually want to have a look at your replay straight after up 
+This will be the most convenient way to use Rewind since you usually want to have a look at your replay right after you have finished/failed a map.
 
-Rewind will watch for any new replay file that gets inserted into the `osu!/Replays` folder. It will then take a look at your osu! game files to know which beatmap to load (even unsubmitted maps / practice maps can be loaded).
+The file watcher will watch for any new replay file that gets inserted into the `osu!/Replays` folder. Rewind will then determine which beatmap to load (even unsubmitted ones) based on your osu! game files.
 
-So following ways are possible:
+Therefore you can use the file watcher in the following ways:
 * At a score screen, press F2 to export the replay to the `Replays` folder ([clip](https://youtu.be/8jDJOWPbK-I))
 * At a fail screen you can also press F2 to export the failed replay ([clip](https://youtu.be/b_kk0u2ks9U))
 * Add a replay file into the “Replays” folder (with copy paste for example)
