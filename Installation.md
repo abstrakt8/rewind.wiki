@@ -1,19 +1,24 @@
 ## Windows
 
+First download the .exe file from the [release page](https://github.com/abstrakt8/rewind/releases/tag/latest) e.g. "Rewind-Setup-0.1.0.exe"
+
+Windows might show you some security warnings about the execution file since it is not verified with a code certificate (they cost about 500$ lol). I can assure you that it is safe to execute (the code is open source) so f
+
 
 
 ## Linux
 
-The binary is an ["AppImage"](https://appimage.org/) file that you can easily execute from the command line. 
+First download the [AppImage](https://appimage.org/) file e.g. "Rewind-0.1.0.AppImage" from the [release page](https://github.com/abstrakt8/rewind/releases/tag/latest)
 
-You might need to give the binary execution rights beforehand:
+Then you need to give the file execution permissions:
 
 ```
 chmod u+x Rewind-0.1.0.AppImage
 ```
 
-You can start it with
+You can then start it with:
 
 ```
 ./Rewind-0.1.0.AppImage
 ```
+
