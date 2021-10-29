@@ -2,9 +2,9 @@
 
 First download the .exe file from the [release page](https://github.com/abstrakt8/rewind/releases/tag/latest) e.g. "Rewind-Setup-0.1.0.exe"
 
-Windows might show you some security warnings about the execution file since it is not verified with a code certificate (they cost about 500$ lol). I can assure you that it is safe to execute (the code is open source) so f
+Windows might show you some security warnings about the execution file since it is not verified with a code certificate (they cost about 500$ lol). Just click on "More Info" -> "Run anyway" to run the installation.
 
-
+If for some reason the installation fails, try running the executable as admin.
 
 ## Linux
 
