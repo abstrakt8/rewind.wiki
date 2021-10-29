@@ -8,7 +8,6 @@ Currently there are a few ways to open a replay in Rewind:
 
 Either use the menu item or press the shortcut (Ctrl+O) to open up the file dialog to select your replay file (ending with `.osr`).
 
-![Animation opening replay manually](https://i.imgur.com/bUhe94p.gif)
 
 ## File watcher
 
