@@ -41,5 +41,13 @@ The small colored ticks are:
 * Green: 100
 
 
+## Statistics
+
+![statistics](https://i.imgur.com/jR93eL9.png)
+
+* UR (Unstable Rate) is the standard deviation of your hit errors multiplied by 10. In other words, it indicates how precise your hits were.
+* Mean is the average of the hit errors. If you are experienced enough, you can take this number to adjust your local offset accordingly (if you have no idea what I said, don't do it).
+* Local (experimental) mean/UR only take the hit errors of the **last second** into account. 
+* Global means every hit error so far will be considered.
 
 
