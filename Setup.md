@@ -15,5 +15,8 @@ If one of them does not exist, an error message will be shown.
 ```
 mklink /D Songs Beatmaps
 ```
+
+By default there is already an empty `Songs` folder, so might you have to delete/move that folder beforehand since you don't use that anyways
+
 * If you have just recently installed osu!, the “Replays” folder might not exist. In that case, add an empty folder with that name.
 * The osu! folder check will be done every time Rewind is started. This means that you might be asked to enter the osu! folder location again, if you have moved it to somewhere else.
