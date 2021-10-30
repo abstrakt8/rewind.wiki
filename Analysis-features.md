@@ -28,4 +28,18 @@ There are some tech maps that have very weird slider shapes where you can't even
 
 ![slider dev mode 2](https://i.imgur.com/AGsjGGs.png)
 
+## Playbar
+
+![playbar](https://i.imgur.com/vksB6Gg.png)
+
+The graph that looks like a mountain is the difficulty graph and it is an estimation of how difficult that part is (can be disabled in the settings)
+
+The small colored ticks are:
+* Red: miss
+* Orange: slider break
+* Yellow: 50
+* Green: 100
+
+
+
 
