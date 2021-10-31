@@ -1,10 +1,22 @@
 Some of the common issues / frequently answered questions are listed below:
 
+# Setup / Installation
+
 ## I'm stuck at the loading screen
 Try running it as admin and when the Windows Firewall asks for permissions, enable them.
 
+## My beatmaps folder is not located in "osu!/Songs", what do I do?
+If your beatmap folder is not named Songs then create a symbolic link named Songs to your beatmaps folder (let's say Beatmaps). Run a console as an admin and execute:
+```
+mklink /D Songs Beatmaps
+```
+By default there is already an empty Songs folder, so might you have to delete/move that folder beforehand since you don't use that anyways
+
+
 ## How to change the osu! Folder location?
 As of now edit the path of the "rewind.cfg" file or just delete it.
+
+# General
 
 ## The replay does not get loaded
 
