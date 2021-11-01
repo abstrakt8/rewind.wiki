@@ -32,4 +32,4 @@ You can then start it with:
 
 ## macOS
 
-Not officially supported, but you can [build it from source](wiki/Building-from-source). Many things such as keyboard shortcuts or title bar won't work as expected.
+Not officially supported, but you can [[build it from source|Building-from-source]]. Many things such as keyboard shortcuts or title bar won't work as expected.
