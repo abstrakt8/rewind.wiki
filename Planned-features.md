@@ -3,10 +3,14 @@
 ## Gameplay rendering
 
 * Other spinner elements (currently only the spinner approach circle is shown)
-* Hit sounds and other effect sounds (such as combo breaking)
 * Note lock indicator (probably just a shake animation like in osu!)
 * Improve performance 
 * Option to disable hit circle explosion animation
+
+## Gameplay audio
+
+* Hit sounds and other effect sounds (such as combo breaking)
+* Fix audio off sync issue somehow
 
 ## Analysis tools
 
