@@ -8,4 +8,6 @@ yarn run downloadDefaultSkins
 yarn run desktop:build-package:prod
 ```
 
+The binary can then be found in `dist/electron`.
+
 Note: These commands will probably change.
