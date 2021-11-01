@@ -23,17 +23,19 @@
 This refers to the very fast heuristic algorithm that allows simulating the game play (even longer ones) within a second:
 
 * Setup test automation 
-
 * Spinner simulation
-
 * Fix double tap bug
-
 * Fix certain edge cases
 
+Lower priority:
+* RX support
+* ScoreV2 support
+* pp-related stuff
 
 ## Others
 
 * Jumping to next "combo break" (miss / slider break) event as a shortcut or similar
 * Full screen
+* Generating small clips (.mp4) 
 * (?) Discord Bot for generating small clips / images
 
