@@ -8,9 +8,11 @@ If for some reason the installation fails, try running the executable as admin.
 
 ## Linux
 
-### Arch Linux
+### AUR package (Arch, Manjaro, ...)
 
 There is an [AUR package](https://aur.archlinux.org/packages/rewind-bin/) maintained by [Malteser](https://github.com/aMalteser).
+
+You can use an AUR helper (e.g. `yay`) to ease the installation process.
 
 ### General
 
