@@ -23,7 +23,7 @@
 This refers to the very fast heuristic algorithm that allows simulating the game play (even longer ones) within a second:
 
 * Setup test automation 
-* Spinner simulation
+* Spinner simulation (currently it's always judged as 300 regardless you missed or not)
 * Fix double tap bug
 * Fix certain edge cases
 
