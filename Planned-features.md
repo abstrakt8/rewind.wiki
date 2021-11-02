@@ -2,7 +2,7 @@
 
 ## Gameplay rendering
 
-* Other spinner elements (currently only the spinner approach circle is shown)
+* Other spinner textures (currently only the spinner approach circle is rendered)
 * Note lock indicator (probably just a shake animation like in osu!)
 * Improve performance 
 * Option to disable hit circle explosion animation
