@@ -1,7 +1,14 @@
-The first time Rewind is launched you will be greeted with a setup screen in which you are asked to enter your osu! location. If you don’t know where it is then follow these steps:
+The first time Rewind is launched you will be greeted with a setup screen in which you are asked to enter your osu! location. 
+
+## Where is my osu! folder located?
+
+Usually in `%LOCALAPPDATA%\osu!`, but to be absolutely sure you can also follow these steps:
 * Open osu!
 * Open the settings (Ctrl+O)
 * Click on the "Open osu! folder" button in the "Updates" section.
+
+
+## It says that the folder does not look like a valid osu! directory!
 
 In order for Rewind to work, the following directories / files will be checked at your given osu! directory: 
 * `osu!.db`, `scores.db`
