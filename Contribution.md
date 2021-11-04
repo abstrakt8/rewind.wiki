@@ -8,3 +8,5 @@ You can contribute by:
 If you want to contribute, please join the [Dev Discord](https://discord.gg/pwCVATunVt).
 
 Currently, a large portion of the code is in a "volatile" / "prototype" / "proof of concept" state. So if you want to contribute by developing, please notify me beforehand.
+
+Documentation (diagrams, concept, ...) will be created soon.
