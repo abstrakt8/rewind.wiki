@@ -5,3 +5,5 @@ If you are new, you can read the following pages to get an overview of Rewind:
 * [Analysis features](wiki/Analysis-features)
 
 Please read the [FAQ](wiki/FAQ) before reporting an issue.
+
+If you want to contribute, read [Contribution](wiki/Contribution) first.
