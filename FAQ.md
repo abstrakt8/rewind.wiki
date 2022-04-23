@@ -12,6 +12,11 @@ mklink /D Songs Beatmaps
 ```
 By default there is already an empty Songs folder, so might you have to delete/move that folder beforehand since you don't use that anyways
 
+Another example using absolute paths (replace the second argument with the path of your actual "osu! Songs" folder): 
+
+```
+mklink /D C:\Users\User\Documents\osu!\Songs D:\OsuSongs
+```
 
 ## How to change the osu! Folder location?
 As of now edit the path of the "rewind.cfg" file or just delete it.
